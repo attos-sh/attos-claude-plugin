@@ -1,0 +1,16 @@
+{
+  "name": "attos",
+  "owner": {
+    "name": "Discrete Instruments LLC",
+    "email": "support@attos.sh",
+    "url": "https://attos.sh"
+  },
+  "plugins": [
+    {
+      "name": "attos",
+      "description": "Usage-based billing, real-time metering, AI credit holds, entitlements, and hosted MCP for Attos.",
+      "version": "0.1.0",
+      "source": "./"
+    }
+  ]
+}

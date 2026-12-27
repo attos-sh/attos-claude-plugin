@@ -1,0 +1,16 @@
+{
+  "name": "attos",
+  "displayName": "Attos",
+  "version": "0.1.0",
+  "description": "Usage-based billing, real-time metering, AI credit holds, entitlements, and margin analytics for Attos.",
+  "author": {
+    "name": "Discrete Instruments LLC",
+    "email": "support@attos.sh",
+    "url": "https://attos.sh"
+  },
+  "homepage": "https://attos.sh",
+  "repository": "https://github.com/attos-sh/attos-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["billing", "usage-based-billing", "metering", "ai-credits", "entitlements", "mcp", "stripe"],
+  "mcpServers": ".mcp.json"
+}
