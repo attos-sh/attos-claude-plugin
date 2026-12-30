@@ -9,8 +9,9 @@
     {
       "name": "attos",
       "description": "Usage-based billing, real-time metering, AI credit holds, entitlements, and hosted MCP for Attos.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": "./"
     }
-  ]
+  ],
+  "description": "Official Attos Claude Code plugin and portable billing/metering agent skill."
 }
