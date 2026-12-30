@@ -1,7 +1,7 @@
 {
   "name": "attos",
   "displayName": "Attos",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Usage-based billing, real-time metering, AI credit holds, entitlements, and margin analytics for Attos.",
   "author": {
     "name": "Discrete Instruments LLC",
