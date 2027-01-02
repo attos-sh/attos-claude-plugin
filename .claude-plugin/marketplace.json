@@ -9,7 +9,7 @@
     {
       "name": "attos",
       "description": "Usage-based billing, real-time metering, AI credit holds, entitlements, and hosted MCP for Attos.",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "source": "./"
     }
   ],
